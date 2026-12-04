@@ -1,0 +1,143 @@
+{
+  "partition_date": "2026-12-10",
+  "scope": "cn-east-expo",
+  "effective_window": {
+    "start_minute": 480,
+    "end_minute": 1320
+  },
+  "venues": [
+    {
+      "venue_id": "VN-HALL-A1",
+      "name": "云澜主报告厅 A1",
+      "campus": "东区会展中心",
+      "capacity": 420,
+      "hourly_rate_cny": 6800.0,
+      "facilities": ["4k-led-wall", "simultaneous-interpretation", "dual-podium", "livestream-encoder", "acoustics-pro"],
+      "tags": ["keynote", "plenary", "press-conference"],
+      "open_start": "08:00",
+      "open_end": "22:00",
+      "initial_bookings": [
+        {
+          "booking_id": "BK-9001",
+          "organizer": "华东人工智能年会组委会",
+          "start": "09:00",
+          "end": "10:30",
+          "attendees": 380,
+          "status": "CONFIRMED"
+        },
+        {
+          "booking_id": "BK-9002",
+          "organizer": "智能制造高峰论坛",
+          "start": "10:30",
+          "end": "12:00",
+          "attendees": 310,
+          "status": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "venue_id": "VN-HALL-B2",
+      "name": "明德阶梯演播厅 B2",
+      "campus": "东区会展中心",
+      "capacity": 260,
+      "hourly_rate_cny": 4500.0,
+      "facilities": ["4k-led-wall", "livestream-encoder", "wireless-mic-array", "stage-lighting"],
+      "tags": ["product-launch", "workshop", "keynote"],
+      "open_start": "08:00",
+      "open_end": "21:30",
+      "initial_bookings": [
+        {
+          "booking_id": "BK-9003",
+          "organizer": "开源数据库技术沙龙",
+          "start": "13:30",
+          "end": "15:30",
+          "attendees": 220,
+          "status": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "venue_id": "VN-ROOM-C3",
+      "name": "青松圆桌研讨室 C3",
+      "campus": "南区研发楼",
+      "capacity": 85,
+      "hourly_rate_cny": 1800.0,
+      "facilities": ["simultaneous-interpretation", "interactive-whiteboard", "video-conference", "breakout-lounge"],
+      "tags": ["roundtable", "board-meeting", "panel"],
+      "open_start": "08:30",
+      "open_end": "20:00",
+      "initial_bookings": [
+        {
+          "booking_id": "BK-9004",
+          "organizer": "跨境金融合规圆桌会",
+          "start": "09:00",
+          "end": "11:00",
+          "attendees": 64,
+          "status": "CONFIRMED"
+        },
+        {
+          "booking_id": "BK-9005",
+          "organizer": "工业软件架构评审组",
+          "start": "14:00",
+          "end": "16:30",
+          "attendees": 52,
+          "status": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "venue_id": "VN-ROOM-D4",
+      "name": "星河多功能培训室 D4",
+      "campus": "南区研发楼",
+      "capacity": 140,
+      "hourly_rate_cny": 2600.0,
+      "facilities": ["dual-projector", "wireless-mic-array", "interactive-whiteboard", "high-density-wifi"],
+      "tags": ["training", "hackathon", "workshop"],
+      "open_start": "08:00",
+      "open_end": "21:00",
+      "initial_bookings": [
+        {
+          "booking_id": "BK-9006",
+          "organizer": "分布式存储实训营",
+          "start": "09:30",
+          "end": "12:00",
+          "attendees": 115,
+          "status": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "venue_id": "VN-LAB-E5",
+      "name": "致远全景路演厅 E5",
+      "campus": "西区科创园",
+      "capacity": 180,
+      "hourly_rate_cny": 3600.0,
+      "facilities": ["4k-led-wall", "acoustics-pro", "livestream-encoder", "simultaneous-interpretation"],
+      "tags": ["roadshow", "demo-day", "press-conference"],
+      "open_start": "08:00",
+      "open_end": "22:00",
+      "initial_bookings": [
+        {
+          "booking_id": "BK-9007",
+          "organizer": "硬件芯片投融资路演",
+          "start": "15:00",
+          "end": "17:30",
+          "attendees": 150,
+          "status": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "venue_id": "VN-SUITE-F6",
+      "name": "博雅闭门洽谈厅 F6",
+      "campus": "西区科创园",
+      "capacity": 45,
+      "hourly_rate_cny": 1350.0,
+      "facilities": ["video-conference", "breakout-lounge", "acoustics-pro", "tea-bar"],
+      "tags": ["executive", "roundtable", "interview"],
+      "open_start": "09:00",
+      "open_end": "19:00",
+      "initial_bookings": []
+    }
+  ]
+}

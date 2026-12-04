@@ -1,0 +1,28 @@
+{
+  "partition_date": "2026-12-10",
+  "scope": "cn-east-expo",
+  "revocations": [
+    {
+      "retraction_id": "RT-3001",
+      "venue_id": "VN-HALL-A1",
+      "booking_id": "BK-9001",
+      "reason": "NOSHOW_TIMEOUT",
+      "start": "09:00",
+      "end": "10:30",
+      "detected_at": "2026-12-10T09:18:00Z",
+      "release_slot": true,
+      "operator": "checkin-gate-a1"
+    },
+    {
+      "retraction_id": "RT-3002",
+      "venue_id": "VN-ROOM-C3",
+      "booking_id": "BK-9005",
+      "reason": "VENUE_MAINTENANCE",
+      "start": "14:00",
+      "end": "16:30",
+      "detected_at": "2026-12-10T11:05:00Z",
+      "release_slot": false,
+      "operator": "facility-ops-south"
+    }
+  ]
+}

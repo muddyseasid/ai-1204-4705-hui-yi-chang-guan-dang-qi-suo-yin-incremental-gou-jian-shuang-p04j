@@ -1,0 +1,51 @@
+{
+  "partition_date": "2026-12-10",
+  "scope": "cn-east-expo",
+  "delta_batch_id": "DLT-20261210-01",
+  "events": [
+    {
+      "event_id": "EV-1001",
+      "venue_id": "VN-HALL-A1",
+      "booking_id": "BK-9101",
+      "op": "BOOK",
+      "start": "14:00",
+      "end": "16:00",
+      "attendees": 340,
+      "organizer": "大模型评测标准发布会",
+      "timestamp_epoch": 1765328400
+    },
+    {
+      "event_id": "EV-1002",
+      "venue_id": "VN-HALL-B2",
+      "booking_id": "BK-9102",
+      "op": "BOOK",
+      "start": "15:30",
+      "end": "17:00",
+      "attendees": 195,
+      "organizer": "检索系统工程化分论坛",
+      "timestamp_epoch": 1765328520
+    },
+    {
+      "event_id": "EV-1003",
+      "venue_id": "VN-ROOM-D4",
+      "booking_id": "BK-9103",
+      "op": "BOOK",
+      "start": "13:00",
+      "end": "15:00",
+      "attendees": 120,
+      "organizer": "数据治理实战工作坊",
+      "timestamp_epoch": 1765328640
+    },
+    {
+      "event_id": "EV-1004",
+      "venue_id": "VN-SUITE-F6",
+      "booking_id": "BK-9104",
+      "op": "BOOK",
+      "start": "10:00",
+      "end": "12:00",
+      "attendees": 32,
+      "organizer": "投资委员会季度例会",
+      "timestamp_epoch": 1765328760
+    }
+  ]
+}

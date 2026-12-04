@@ -1,0 +1,67 @@
+{
+  "partition_date": "2026-12-10",
+  "scope": "cn-east-expo",
+  "delta_batch_id": "DLT-DIRTY-01",
+  "events": [
+    {
+      "event_id": "EV-BAD-01",
+      "venue_id": "VN-HALL-A1",
+      "booking_id": "BK-BAD-01",
+      "op": "BOOK",
+      "start": "16:00",
+      "end": "14:00",
+      "attendees": 120,
+      "organizer": "倒置时间窗口异常单"
+    },
+    {
+      "event_id": "EV-BAD-02",
+      "venue_id": "VN-HALL-B2",
+      "booking_id": "BK-BAD-02",
+      "op": "BOOK",
+      "start": "11:00",
+      "end": "11:00",
+      "attendees": 50,
+      "organizer": "零时长档期异常单"
+    },
+    {
+      "event_id": "EV-BAD-03",
+      "venue_id": "VN-ROOM-C3",
+      "booking_id": "BK-BAD-03",
+      "op": "BOOK",
+      "start": "25:30",
+      "end": "26:00",
+      "attendees": 30,
+      "organizer": "越界时钟格式异常单"
+    },
+    {
+      "event_id": "EV-BAD-04",
+      "venue_id": "VN-ROOM-D4",
+      "booking_id": "BK-BAD-04",
+      "op": "BOOK",
+      "start": "16:00",
+      "end": "17:30",
+      "attendees": -12,
+      "organizer": "负人数脏事件"
+    },
+    {
+      "event_id": "EV-BAD-05",
+      "venue_id": "VN-LAB-E5",
+      "booking_id": "BK-BAD-05",
+      "op": "UNKNOWN_OP",
+      "start": "10:00",
+      "end": "11:30",
+      "attendees": 60,
+      "organizer": "未知操作类型脏事件"
+    },
+    {
+      "event_id": "EV-OK-06",
+      "venue_id": "VN-LAB-E5",
+      "booking_id": "BK-9201",
+      "op": "BOOK",
+      "start": "10:00",
+      "end": "11:30",
+      "attendees": 95,
+      "organizer": "正常容错通过研讨会"
+    }
+  ]
+}

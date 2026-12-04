@@ -1,0 +1,25 @@
+{
+  "policy_version": "2026.12.01",
+  "slot_granularity_minutes": 30,
+  "day_open_minute": 480,
+  "day_close_minute": 1320,
+  "bm25": {
+    "k1": 1.25,
+    "b": 0.72
+  },
+  "fusion": {
+    "rrf_k": 30,
+    "lexical_weight": 0.55,
+    "slot_fit_weight": 0.45,
+    "zscore_blend": 0.35
+  },
+  "retraction": {
+    "noshow_grace_minutes": 15,
+    "max_rollback_depth": 12,
+    "tombstone_retention_generations": 24
+  },
+  "cache": {
+    "max_entries": 256,
+    "stale_drift_alert_threshold": 1
+  }
+}

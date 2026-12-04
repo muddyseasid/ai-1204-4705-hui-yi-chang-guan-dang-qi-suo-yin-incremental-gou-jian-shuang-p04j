@@ -1,0 +1,23 @@
+services:
+  venue-slot-index:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "18205:8000"
+    environment:
+      VENUE_INDEX_HOST: "0.0.0.0"
+      VENUE_INDEX_PORT: "8000"
+      VENUE_INDEX_DB: "/app/data/venue_slots.sqlite3"
+      VENUE_INDEX_POLICY: "/app/configs/venue_policy.json"
+    volumes:
+      - venue_slot_data:/app/data
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+volumes:
+  venue_slot_data:
